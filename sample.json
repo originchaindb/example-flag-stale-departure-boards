@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Town",
+    "updated_min": 53,
+    "budget": 5
+  },
+  {
+    "id": "Harbour",
+    "updated_min": 57,
+    "budget": 5
+  },
+  {
+    "id": "City",
+    "updated_min": 48,
+    "budget": 15
+  }
+]
