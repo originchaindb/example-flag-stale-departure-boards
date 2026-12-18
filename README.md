@@ -1,6 +1,6 @@
 # Flag stale departure boards
 
-**Railway information** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3902) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#flag-stale-departure-boards)
+**Railway information** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3902)
 
 **Which board is showing old data?** A station board can display a perfectly formatted departure from an old feed. A freshness test lets staff find boards that have stopped updating on time.
 
